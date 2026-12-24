@@ -8,11 +8,8 @@
 <meta name="description" content="Katalog paket jasa fotografi. Pesan mudah via WhatsApp.">
 <!--og-start-->
 <meta property="og:type" content="website">
-<meta property="og:title" content="JackMaut Photography — Katalog Jasa Foto">
-<meta property="og:description" content="Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.">
-<meta property="og:url" content="https://al-yuzki.github.io/E-Kalatog-photographer-jakaria/">
-<meta property="og:image" content="https://al-yuzki.github.io/E-Kalatog-photographer-jakaria/img/cover-my00dhr4.jpg">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Katalog Jasa Foto">
+<meta property="og:description" content="Pilih paket foto dan pesan lewat WhatsApp.">
 <!--og-end-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -288,6 +285,7 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
 <div class="adminbar" id="adminbar" hidden>
   <button class="btn" id="aAdd">+ Paket</button>
   <button class="btn sec" id="aStore">Info Toko</button>
+  <button class="btn sec" id="aJadwal">Jadwal Terisi</button>
   <button class="btn sec" id="aBayar">Transport &amp; Bayar</button>
   <button class="btn sec" id="aText">Teks Halaman</button>
   <button class="btn sec" id="aPub">Publikasi</button>
@@ -335,6 +333,7 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
       <label>Lokasi acara *<textarea id="fAddr" rows="2" placeholder="Nama gedung / alamat lokasi"></textarea></label>
       <div>
         <label>Tanggal acara *<input type="date" id="fZip"></label>
+        <p class="msg bad" id="dateMsg" role="alert" hidden></p>
       </div>
       <label>Jam mulai *<input type="time" id="fTime"></label>
       <label>Catatan (opsional)<input type="text" id="fNote" placeholder="Mis. tema foto, jumlah orang"></label>
@@ -428,6 +427,19 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
   </div>
 </div>
 
+<div class="mbg" id="mJadwal" hidden>
+  <div class="mbox">
+    <div class="mhead"><h3>Jadwal Terisi</h3><button type="button" data-close aria-label="Tutup">✕</button></div>
+    <div class="mbody">
+      <p class="hint">Masukkan tanggal yang sudah dibooking, lalu tekan Publikasi. Hanya tanggal yang disimpan, tanpa nama pelanggan.</p>
+      <div id="jList"></div>
+      <label>Alamat Web App Google (booking otomatis)<input id="jApi" placeholder="https://script.google.com/macros/s/.../exec"></label>
+      <p class="hint">Booking otomatis tersimpan di Google Sheet. Untuk membatalkannya, hapus barisnya di sheet. Daftar di atas untuk booking yang Anda catat sendiri.</p>
+    </div>
+    <div class="mfoot"><button type="button" class="btn" data-close>Selesai</button></div>
+  </div>
+</div>
+
 <div class="mbg" id="mBayar" hidden>
   <div class="mbox">
     <div class="mhead"><h3>Transport, Diskon &amp; Bayar</h3><button type="button" data-close aria-label="Tutup">✕</button></div>
@@ -511,46 +523,13 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
 <!-- DATA KATALOG: dikelola otomatis oleh menu admin. Boleh diedit manual dengan hati-hati. -->
 <script id="catalog-data" type="application/json">
 {
-  "rev": 1798043871807,
   "store": {
-    "name": "JackMaut Photography",
+    "name": "[Nama Usaha] Photography",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
-    "whatsapp": "6285775517756",
+    "whatsapp": "",
     "instagram": "",
     "email": "",
-    "address": "Kabupaten Tangerang"
-  },
-  "site": {
-    "eyebrow": "Harga masih contoh",
-    "title": "Jasa Foto\nuntuk setiap momen",
-    "cta": "Lihat Paket",
-    "steps": [
-      "Pilih paket",
-      "Isi jadwal dan lokasi",
-      "Kirim pesanan via WhatsApp",
-      "Konfirmasi jadwal dan DP"
-    ],
-    "features": [],
-    "catalogTitle": "Paket Foto",
-    "tipsTitle": "Sebelum memesan",
-    "tips": [
-      "Jadwal dipastikan setelah dikonfirmasi lewat WhatsApp.",
-      "Siapkan tanggal, jam mulai, dan lokasi acara."
-    ],
-    "cover": "img/cover-my00dhr4.jpg",
-    "logo": "",
-    "ongkir": [],
-    "voucher": [],
-    "bayar": [
-      {
-        "nama": "Transfer Bank",
-        "info": "12345678"
-      },
-      {
-        "nama": "Tunai",
-        "info": ""
-      }
-    ]
+    "address": "[Kota Anda]"
   },
   "products": [
     {
@@ -559,8 +538,8 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
       "category": "Pernikahan",
       "origin": "07.00 - 21.00",
       "flower": "",
-      "desc": "Akad + resepsi, full day\n\n\n\n\n\nFotografer yang fokus menangkap cerita lewat cahaya, komposisi, dan momen jujur. Berpengalaman di sesi portrait, event, dan komersial dengan alur kerja rapi dari pemotretan sampai color grading.",
-      "image": "img/wed-0-mxzye2ee.jpg",
+      "desc": "Akad + resepsi, full day",
+      "image": "",
       "badge": "",
       "variants": [
         {
@@ -568,11 +547,7 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
           "price": 3500000
         }
       ],
-      "stock": true,
-      "images": [
-        "img/wed-0-mxzye2ee.jpg"
-      ],
-      "ver": "08eac55"
+      "stock": true
     },
     {
       "id": "pre",
@@ -581,7 +556,7 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
       "origin": "06.00 - 18.00",
       "flower": "",
       "desc": "Sesi foto outdoor / studio",
-      "image": "img/pre-0-my00ib38.jpg",
+      "image": "",
       "badge": "",
       "variants": [
         {
@@ -589,11 +564,7 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
           "price": 1500000
         }
       ],
-      "stock": true,
-      "images": [
-        "img/pre-0-my00ib38.jpg"
-      ],
-      "ver": "4baee87"
+      "stock": true
     },
     {
       "id": "lamaran",
@@ -610,9 +581,7 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
           "price": 1000000
         }
       ],
-      "stock": true,
-      "images": [],
-      "ver": "d0f739e"
+      "stock": true
     },
     {
       "id": "ultah",
@@ -629,9 +598,7 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
           "price": 600000
         }
       ],
-      "stock": true,
-      "images": [],
-      "ver": "6ff8f3f"
+      "stock": true
     },
     {
       "id": "futsal",
@@ -648,9 +615,7 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
           "price": 400000
         }
       ],
-      "stock": true,
-      "images": [],
-      "ver": "2450b2a"
+      "stock": true
     },
     {
       "id": "hunting",
@@ -667,16 +632,9 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
           "price": 300000
         }
       ],
-      "stock": true,
-      "images": [],
-      "ver": "b69aadf"
+      "stock": true
     }
-  ],
-  "admin": {
-    "salt": "78e9811c84282f4cf5b855916781cc9d",
-    "iter": 150000,
-    "hash": "3f4c65d850b3da7e8ff5057ba16d658f2191001449254859eff35e728c849c3e"
-  }
+  ]
 }
 </script>
 
@@ -691,7 +649,7 @@ const enc=new TextEncoder();
 
 const DEFAULT_SITE={"eyebrow": "Harga masih contoh", "title": "Jasa Foto\nuntuk setiap momen", "cta": "Lihat Paket", "steps": ["Pilih paket", "Isi jadwal dan lokasi", "Kirim pesanan via WhatsApp", "Konfirmasi jadwal dan DP"], "features": [], "catalogTitle": "Paket Foto", "tipsTitle": "Sebelum memesan", "tips": ["Jadwal dipastikan setelah dikonfirmasi lewat WhatsApp.", "Siapkan tanggal, jam mulai, dan lokasi acara."],
   cover:"", logo:"",
-  ongkir:[], voucher:[],
+  ongkir:[], voucher:[], terisi:[], apiJadwal:"",
   bayar:[{nama:"Transfer Bank",info:""},{nama:"E-Wallet / QRIS",info:""},{nama:"Tunai",info:""}]
 };
 function mergeSite(s){const d=clone(DEFAULT_SITE);if(s)Object.keys(d).forEach(k=>{if(s[k]!==undefined)d[k]=s[k];});return d;}
@@ -847,6 +805,21 @@ function fillChoices(){
   $("#vWrap").hidden=!site.voucher.some(v=>v.kode); if($("#vWrap").hidden)$("#fVoucher").value="";
   payInfo();
 }
+const PESAN_TERISI="Jadwal pada tanggal ini sudah ada booking. Harap pilih tanggal lain.";
+let terisiOnline=[];
+const apiJadwal=()=>/^https:\/\/script\.google\.com\//.test(site.apiJadwal)?site.apiJadwal:"";
+async function ambilJadwal(){
+  if(!apiJadwal())return;
+  try{
+    const r=await (await fetch(apiJadwal(),{cache:"no-store",signal:AbortSignal.timeout(10000)})).json();
+    if(Array.isArray(r.terisi)){terisiOnline=r.terisi;cekTanggal();}
+  }catch(e){}
+}
+function cekTanggal(){
+  const t=$("#fZip").value, penuh=!!t&&(site.terisi.includes(t)||terisiOnline.includes(t));
+  $("#dateMsg").textContent=penuh?PESAN_TERISI:""; $("#dateMsg").hidden=!penuh;
+  return !penuh;
+}
 function payInfo(){const b=site.bayar.filter(x=>x.nama)[$("#fPay").value===""?-1:+$("#fPay").value];$("#payInfo").textContent=b&&b.info?b.info:"";}
 function drawSum(sub){
   const h=hitung(sub);
@@ -883,17 +856,19 @@ const OF=["fName","fPhone","fAddr","fZip","fTime","fNote"];
 const savedCust=(()=>{try{return JSON.parse(localStorage.getItem("foto_cust")||"{}");}catch(e){return{};}})();
 function openOrder(){
   OF.forEach(id=>{const el=$("#"+id);if(!el.value)el.value=["fNote","fZip","fTime"].includes(id)?"":(savedCust[id]||"");});
-  $("#oErr").hidden=true; fillChoices(); drawCart(); showM("mOrder");
+  $("#oErr").hidden=true; fillChoices(); drawCart(); const d=new Date(); $("#fZip").min=new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10); cekTanggal(); ambilJadwal(); showM("mOrder");
 }
 $("#cartBar").addEventListener("click",openOrder);
 $("#cartTop").addEventListener("click",openOrder);
 $("#fShip").addEventListener("change",drawCart);
+$("#fZip").addEventListener("input",cekTanggal);
+$("#fZip").addEventListener("change",cekTanggal);
 $("#fVoucher").addEventListener("input",drawCart);
 $("#fPay").addEventListener("change",payInfo);
 $("#oMore").addEventListener("click",()=>hideM("mOrder"));
 $("#oClear").addEventListener("click",()=>{cart=[];drawCart();});
 
-$("#orderForm").addEventListener("submit",e=>{
+$("#orderForm").addEventListener("submit",async e=>{
   e.preventDefault();
   const items=resolveCart(); if(!items.length)return;
   const val=id=>$("#"+id).value.trim(), errs=[];
@@ -901,9 +876,11 @@ $("#orderForm").addEventListener("submit",e=>{
   if(!/^[0-9+\-\s]{8,16}$/.test(val("fPhone")))errs.push("No. WhatsApp/HP yang valid");
   if(val("fAddr").length<8)errs.push("Lokasi acara");
   if(!val("fZip"))errs.push("Tanggal acara");
+  else if(val("fZip")<$("#fZip").min)errs.push("Tanggal acara (sudah lewat)");
   if(!val("fTime"))errs.push("Jam mulai");
   if(!$("#shipWrap").hidden&&$("#fShip").value==="")errs.push("Area acara (biaya transport)");
   if(!$("#payWrap").hidden&&$("#fPay").value==="")errs.push("Metode pembayaran");
+  if(!cekTanggal()){const el=$("#oErr");el.textContent=PESAN_TERISI;el.hidden=false;return;}
   if(errs.length){const el=$("#oErr");el.textContent="Mohon lengkapi: "+errs.join(", ")+".";el.hidden=false;return;}
   try{const k={};OF.forEach(id=>{if(!["fNote","fZip","fTime"].includes(id))k[id]=val(id);});localStorage.setItem("foto_cust",JSON.stringify(k));}catch(x){}
   const total=items.reduce((s,i)=>s+i.qty*i.v.price,0);
@@ -923,8 +900,22 @@ $("#orderForm").addEventListener("submit",e=>{
     links.length?"":null, links.length?(links.length>1?"Link paket:":"Link paket:"):null, ...links
   ].filter(l=>l!==null).join("\n");
   if(!store.whatsapp){const el=$("#oErr");el.textContent="Nomor WhatsApp usaha belum diisi.";el.hidden=false;return;}
-  window.open(waBase()+"?text="+encodeURIComponent(msg),"_blank","noopener");
+  let catatan="";
+  if(apiJadwal()){
+    const btn=$("#oSend"), el=$("#oErr"); if(btn.disabled)return;
+    btn.disabled=true; btn.textContent="Mengecek jadwal…"; el.hidden=true;
+    const tanggal=val("fZip");
+    try{
+      const r=await (await fetch(apiJadwal(),{method:"POST",signal:AbortSignal.timeout(15000),
+        body:JSON.stringify({tanggal,nama:val("fName"),hp:val("fPhone"),paket:items.map(i=>i.p.name).join(", ")})})).json();
+      if(r.ok===false){terisiOnline.push(tanggal);cekTanggal();el.textContent=PESAN_TERISI;el.hidden=false;return;}
+      if(r.ok!==true)throw 0;
+    }catch(x){catatan="\n\n(Jadwal belum tercatat otomatis, mohon dicek.)";}
+    finally{btn.disabled=false;btn.textContent="Kirim Pesanan ke WhatsApp";}
+  }
+  const url=waBase()+"?text="+encodeURIComponent(msg+catatan);
   cart=[]; drawCart(); hideM("mOrder");
+  location.assign(url);
 });
 
 /* ================= DETAIL PRODUK ================= */
@@ -1177,7 +1168,7 @@ function listEditor(host,arr,fields,blank,onChange){
   arr.forEach((it,i)=>{
     const row=document.createElement("div");row.className="lrow";
     fields.forEach(f=>{
-      const inp=document.createElement("input");inp.placeholder=f.ph||"";inp.value=f.k?it[f.k]:it;
+      const inp=document.createElement("input");if(f.type)inp.type=f.type;inp.placeholder=f.ph||"";inp.value=f.k?it[f.k]:it;
       if(f.cls)inp.className=f.cls;
       inp.addEventListener("input",()=>{if(f.k)it[f.k]=inp.value;else arr[i]=inp.value;onChange();});
       row.appendChild(inp);
@@ -1215,6 +1206,8 @@ function fillBayar(){
   listEditor($("#bVoucher"),site.voucher,[{k:"kode",ph:"Kode"},{k:"potongan",ph:"10% atau 15000"},{k:"min",ph:"Min. belanja"}],()=>({kode:"",potongan:"",min:""}),ch);
   listEditor($("#bPay"),site.bayar,[{k:"nama",ph:"Nama metode"},{k:"info",ph:"No. rekening / keterangan"}],()=>({nama:"",info:""}),ch);
 }
+$("#jApi").addEventListener("input",()=>{site.apiJadwal=$("#jApi").value.trim();persist(true);});
+$("#aJadwal").addEventListener("click",()=>{$("#jApi").value=site.apiJadwal;site.terisi.sort();listEditor($("#jList"),site.terisi,[{k:null,type:"date"}],"",()=>persist(true));showM("mJadwal");});
 $("#aBayar").addEventListener("click",()=>{fillBayar();showM("mBayar");});
 Object.keys(tMap).forEach(id=>$("#"+id).addEventListener("input",()=>{site[tMap[id]]=$("#"+id).value;persist(true);applySite();}));
 $("#aText").addEventListener("click",()=>{fillTextForm();showM("mText");});
@@ -1426,7 +1419,7 @@ function focusHash(){
 }
 window.addEventListener("hashchange",focusHash);
 let wasEditing=false;try{wasEditing=sessionStorage.getItem(SESS)==="1"&&!!getAuth();}catch(e){}
-applyStore(); applySite(); render(); drawCart();
+applyStore(); applySite(); render(); drawCart(); ambilJadwal();
 if(wasEditing)enterEdit();
 focusHash();
 })();
