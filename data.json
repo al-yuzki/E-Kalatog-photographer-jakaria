@@ -1,4 +1,5 @@
 {
+  "rev": 1798080409601,
   "store": {
     "name": "[Nama Usaha] Photography",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
@@ -6,6 +7,44 @@
     "instagram": "",
     "email": "",
     "address": "[Kota Anda]"
+  },
+  "site": {
+    "eyebrow": "Harga masih contoh",
+    "title": "Jasa Foto\nuntuk setiap momen",
+    "cta": "Lihat Paket",
+    "steps": [
+      "Pilih paket",
+      "Isi jadwal dan lokasi",
+      "Kirim pesanan via WhatsApp",
+      "Konfirmasi jadwal dan DP"
+    ],
+    "features": [],
+    "catalogTitle": "Paket Foto",
+    "tipsTitle": "Sebelum memesan",
+    "tips": [
+      "Jadwal dipastikan setelah dikonfirmasi lewat WhatsApp.",
+      "Siapkan tanggal, jam mulai, dan lokasi acara."
+    ],
+    "cover": "",
+    "logo": "",
+    "ongkir": [],
+    "voucher": [],
+    "terisi": [],
+    "apiJadwal": "",
+    "bayar": [
+      {
+        "nama": "Transfer Bank",
+        "info": ""
+      },
+      {
+        "nama": "E-Wallet / QRIS",
+        "info": ""
+      },
+      {
+        "nama": "Tunai",
+        "info": ""
+      }
+    ]
   },
   "products": [
     {
@@ -15,7 +54,7 @@
       "origin": "07.00 - 21.00",
       "flower": "",
       "desc": "Akad + resepsi, full day",
-      "image": "",
+      "image": "img/wed-0-my0yndfm.jpg",
       "badge": "",
       "variants": [
         {
@@ -23,7 +62,11 @@
           "price": 3500000
         }
       ],
-      "stock": true
+      "stock": true,
+      "images": [
+        "img/wed-0-my0yndfm.jpg"
+      ],
+      "ver": "6685c31"
     },
     {
       "id": "pre",
@@ -40,7 +83,9 @@
           "price": 1500000
         }
       ],
-      "stock": true
+      "stock": true,
+      "images": [],
+      "ver": "d1ee2c6"
     },
     {
       "id": "lamaran",
@@ -57,7 +102,9 @@
           "price": 1000000
         }
       ],
-      "stock": true
+      "stock": true,
+      "images": [],
+      "ver": "b82bd0b"
     },
     {
       "id": "ultah",
@@ -74,7 +121,9 @@
           "price": 600000
         }
       ],
-      "stock": true
+      "stock": true,
+      "images": [],
+      "ver": "bd871f0"
     },
     {
       "id": "futsal",
@@ -91,7 +140,9 @@
           "price": 400000
         }
       ],
-      "stock": true
+      "stock": true,
+      "images": [],
+      "ver": "91d0b2c"
     },
     {
       "id": "hunting",
@@ -108,7 +159,14 @@
           "price": 300000
         }
       ],
-      "stock": true
+      "stock": true,
+      "images": [],
+      "ver": "775edf4"
     }
-  ]
+  ],
+  "admin": {
+    "salt": "a295b08ce5776e87277d33c4cb9b5c83",
+    "iter": 150000,
+    "hash": "e70ab6dcc27570ac4a45eb6e72515ee854a2079e6baedcfbdc4411f05a09d4c7"
+  }
 }
