@@ -1,5 +1,5 @@
 {
-  "rev": 1798080409601,
+  "rev": 1798080656288,
   "store": {
     "name": "[Nama Usaha] Photography",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
@@ -30,7 +30,7 @@
     "ongkir": [],
     "voucher": [],
     "terisi": [],
-    "apiJadwal": "",
+    "apiJadwal": "https://script.google.com/macros/s/AKfycbxxH0GYVjpb6QtJk63dV8lJe2NGbftCLoBcqGhadnPuUyEjLZvW2E0KQqac01l7Y6Mo9w/exec",
     "bayar": [
       {
         "nama": "Transfer Bank",
