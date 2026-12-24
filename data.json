@@ -1,15 +1,15 @@
 {
-  "rev": 1798080976251,
+  "rev": 1798081281811,
   "store": {
-    "name": "[Nama Usaha] Photography",
+    "name": "JackMaut Photography",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
     "whatsapp": "6285775517756",
-    "instagram": "",
-    "email": "",
+    "instagram": "Jackmaut",
+    "email": "jackmaut",
     "address": "Kabupaten Tangerang, Tigaraksa."
   },
   "site": {
-    "eyebrow": "Muka Lu Kaya Monyet Hihu",
+    "eyebrow": "Selamat Datang",
     "title": "Jasa Foto\nuntuk setiap momen",
     "cta": "Lihat Paket",
     "steps": [
@@ -66,7 +66,7 @@
       "images": [
         "img/wed-0-my0yndfm.jpg"
       ],
-      "ver": "6685c31"
+      "ver": "789db4b"
     },
     {
       "id": "pre",
@@ -85,7 +85,7 @@
       ],
       "stock": true,
       "images": [],
-      "ver": "d1ee2c6"
+      "ver": "8567e88"
     },
     {
       "id": "lamaran",
@@ -104,7 +104,7 @@
       ],
       "stock": true,
       "images": [],
-      "ver": "b82bd0b"
+      "ver": "d0f739e"
     },
     {
       "id": "ultah",
@@ -123,7 +123,7 @@
       ],
       "stock": true,
       "images": [],
-      "ver": "bd871f0"
+      "ver": "6ff8f3f"
     },
     {
       "id": "futsal",
@@ -142,7 +142,7 @@
       ],
       "stock": true,
       "images": [],
-      "ver": "91d0b2c"
+      "ver": "2450b2a"
     },
     {
       "id": "hunting",
@@ -161,7 +161,7 @@
       ],
       "stock": true,
       "images": [],
-      "ver": "775edf4"
+      "ver": "b69aadf"
     }
   ],
   "admin": {
