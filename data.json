@@ -1,5 +1,5 @@
 {
-  "rev": 1798290983902,
+  "rev": 1798297144851,
   "store": {
     "name": "Gog Potret & maut's potret29",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
@@ -30,7 +30,7 @@
     "ongkir": [],
     "voucher": [],
     "terisi": [],
-    "apiJadwal": "https://script.google.com/macros/s/AKfycbxxH0GYVjpb6QtJk63dV8lJe2NGbftCLoBcqGhadnPuUyEjLZvW2E0KQqac01l7Y6Mo9w/exec",
+    "apiJadwal": "https://script.google.com/macros/s/AKfycbz33e1Kxfinlnr4sq0xiw28O4t-Nfkddi5T_rC4Eq5JF89lET3gaXDgtLabUC-necBO/exec",
     "bayar": [
       {
         "nama": "Transfer Bank",
