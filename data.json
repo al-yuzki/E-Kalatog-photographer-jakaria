@@ -1,5 +1,5 @@
 {
-  "rev": 1798302235005,
+  "rev": 1798302600779,
   "store": {
     "name": "Gog Potret & maut's potret29",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
@@ -79,50 +79,27 @@
       "ver": "64ccf3d"
     },
     {
-      "id": "lamaran",
-      "name": "Engagement & Marriage proposal",
-      "category": "Lamaran & Tunangan",
+      "id": "hunting",
+      "name": "Freewed/Freweeding",
+      "category": "Abadikan Moment",
       "origin": "Opsional",
       "flower": "team",
-      "desc": "Family, Formal, Semi, Friendly",
-      "image": "img/lamaran-0-my3ntxnt.jpg",
-      "badge": "Terlaris",
+      "desc": "Semi, Outdoor, Indoor, Family.",
+      "image": "img/hunting-0-my3nug7o.jpg",
+      "badge": "Umum",
       "variants": [
         {
           "size": "Opsional",
-          "price": 250000
+          "price": 350000
         }
       ],
       "stock": true,
       "images": [
-        "img/lamaran-0-my3ntxnt.jpg",
-        "img/lamaran-1-my3ntz6s.jpg"
+        "img/hunting-0-my3nug7o.jpg",
+        "img/hunting-1-my3nuhg2.jpg",
+        "img/hunting-2-my3nuj73.jpg"
       ],
-      "ver": "8ef5e62"
-    },
-    {
-      "id": "ultah",
-      "name": "Ulang Tahun",
-      "category": "Perayaan",
-      "origin": "Opsional",
-      "flower": "team",
-      "desc": "Anak / dewasa, indoor & outdoor",
-      "image": "img/ultah-0-my3nu0jj.jpg",
-      "badge": "Terlaris",
-      "variants": [
-        {
-          "size": "Opsional",
-          "price": 550000
-        }
-      ],
-      "stock": true,
-      "images": [
-        "img/ultah-0-my3nu0jj.jpg",
-        "img/ultah-1-my3nu21z.jpg",
-        "img/ultah-2-my3nu3ua.jpg",
-        "img/ultah-3-my3nu5g2.jpg"
-      ],
-      "ver": "9775632"
+      "ver": "576c751"
     },
     {
       "id": "futsal",
@@ -151,48 +128,26 @@
       "ver": "5bfacae"
     },
     {
-      "id": "hunting",
-      "name": "Freewed/Freweeding",
-      "category": "Abadikan Moment",
+      "id": "lamaran",
+      "name": "Engagement & Marriage proposal",
+      "category": "Lamaran & Tunangan",
       "origin": "Opsional",
       "flower": "team",
-      "desc": "Semi, Outdoor, Indoor, Family.",
-      "image": "img/hunting-0-my3nug7o.jpg",
-      "badge": "Umum",
+      "desc": "Family, Formal, Semi, Friendly",
+      "image": "img/lamaran-0-my3ntxnt.jpg",
+      "badge": "Terlaris",
       "variants": [
         {
           "size": "Opsional",
-          "price": 350000
+          "price": 250000
         }
       ],
       "stock": true,
       "images": [
-        "img/hunting-0-my3nug7o.jpg",
-        "img/hunting-1-my3nuhg2.jpg",
-        "img/hunting-2-my3nuj73.jpg"
+        "img/lamaran-0-my3ntxnt.jpg",
+        "img/lamaran-1-my3ntz6s.jpg"
       ],
-      "ver": "576c751"
-    },
-    {
-      "id": "khitanan-walimatul-hamil",
-      "name": "Khitanan & Walimatul Hamil",
-      "category": "KHitan & W.H",
-      "origin": "Opsional",
-      "flower": "Team",
-      "desc": "Moment, Family, Friendly",
-      "images": [
-        "img/khitanan-walimatul-hamil-0-my3nukhk.jpg"
-      ],
-      "image": "img/khitanan-walimatul-hamil-0-my3nukhk.jpg",
-      "badge": "Umum",
-      "variants": [
-        {
-          "size": "Opsional",
-          "price": 450000
-        }
-      ],
-      "stock": true,
-      "ver": "0446ac1"
+      "ver": "8ef5e62"
     },
     {
       "id": "wedding-akad",
@@ -215,6 +170,80 @@
       ],
       "stock": true,
       "ver": "5a4eb5b"
+    },
+    {
+      "id": "ultah",
+      "name": "Ulang Tahun",
+      "category": "Perayaan",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Anak / dewasa, indoor & outdoor",
+      "image": "img/ultah-0-my3nu0jj.jpg",
+      "badge": "Terlaris",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 550000
+        }
+      ],
+      "stock": true,
+      "images": [
+        "img/ultah-0-my3nu0jj.jpg",
+        "img/ultah-1-my3nu21z.jpg",
+        "img/ultah-2-my3nu3ua.jpg",
+        "img/ultah-3-my3nu5g2.jpg"
+      ],
+      "ver": "9775632"
+    },
+    {
+      "id": "doksi-ustadz-kyai",
+      "name": "Doksi Ustadz & Kyai",
+      "category": "Dokumentasi Khusus",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Dokumentasi khusus, Moment Pribadi, Asistent",
+      "images": [
+        "img/doksi-ustadz-kyai-0-my3nvwzt.jpg",
+        "img/doksi-ustadz-kyai-1-my3nvyev.jpg",
+        "img/doksi-ustadz-kyai-2-my3nvzo8.jpg",
+        "img/doksi-ustadz-kyai-3-my3nw18o.jpg",
+        "img/doksi-ustadz-kyai-4-my3nw2jw.jpg",
+        "img/doksi-ustadz-kyai-5-my3nw468.jpg"
+      ],
+      "image": "img/doksi-ustadz-kyai-0-my3nvwzt.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 500000
+        }
+      ],
+      "stock": true,
+      "ver": "230af89"
+    },
+    {
+      "id": "acara-keagamaan",
+      "name": "Acara Keagamaan",
+      "category": "Moment & dokumentasi",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Acara, Maulid, Isra mira'z, Razaban, Haul, dls",
+      "images": [
+        "img/acara-keagamaan-0-my3nvprk.jpg",
+        "img/acara-keagamaan-1-my3nvrng.jpg",
+        "img/acara-keagamaan-2-my3nvtpf.jpg",
+        "img/acara-keagamaan-3-my3nvvav.jpg"
+      ],
+      "image": "img/acara-keagamaan-0-my3nvprk.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 550000
+        }
+      ],
+      "stock": true,
+      "ver": "c449f20"
     },
     {
       "id": "hunting-shoot",
@@ -241,6 +270,32 @@
       ],
       "stock": true,
       "ver": "66ec8d5"
+    },
+    {
+      "id": "upacara-pelepasan",
+      "name": "Upacara & Pelepasan",
+      "category": "Sekolah",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Upacara, Pelepasan, Pentas, Pashion show, Dls",
+      "images": [
+        "img/upacara-pelepasan-0-my3nvdxe.jpg",
+        "img/upacara-pelepasan-1-my3nvhea.jpg",
+        "img/upacara-pelepasan-2-my3nvjap.jpg",
+        "img/upacara-pelepasan-3-my3nvkz9.jpg",
+        "img/upacara-pelepasan-4-my3nvmlj.jpg",
+        "img/upacara-pelepasan-5-my3nvo44.jpg"
+      ],
+      "image": "img/upacara-pelepasan-0-my3nvdxe.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 200000
+        }
+      ],
+      "stock": true,
+      "ver": "e2f6d53"
     },
     {
       "id": "acara-sekolahan",
@@ -292,84 +347,29 @@
       "ver": "f256ecc"
     },
     {
-      "id": "upacara-pelepasan",
-      "name": "Upacara & Pelepasan",
-      "category": "Sekolah",
+      "id": "khitanan-walimatul-hamil",
+      "name": "Khitanan & Walimatul Hamil",
+      "category": "KHitan & W.H",
       "origin": "Opsional",
-      "flower": "team",
-      "desc": "Upacara, Pelepasan, Pentas, Pashion show, Dls",
+      "flower": "Team",
+      "desc": "Moment, Family, Friendly",
       "images": [
-        "img/upacara-pelepasan-0-my3nvdxe.jpg",
-        "img/upacara-pelepasan-1-my3nvhea.jpg",
-        "img/upacara-pelepasan-2-my3nvjap.jpg",
-        "img/upacara-pelepasan-3-my3nvkz9.jpg",
-        "img/upacara-pelepasan-4-my3nvmlj.jpg",
-        "img/upacara-pelepasan-5-my3nvo44.jpg"
+        "img/khitanan-walimatul-hamil-0-my3nukhk.jpg"
       ],
-      "image": "img/upacara-pelepasan-0-my3nvdxe.jpg",
+      "image": "img/khitanan-walimatul-hamil-0-my3nukhk.jpg",
       "badge": "Umum",
       "variants": [
         {
           "size": "Opsional",
-          "price": 200000
+          "price": 450000
         }
       ],
       "stock": true,
-      "ver": "e2f6d53"
-    },
-    {
-      "id": "acara-keagamaan",
-      "name": "Acara Keagamaan",
-      "category": "Moment & dokumentasi",
-      "origin": "Opsional",
-      "flower": "team",
-      "desc": "Acara, Maulid, Isra mira'z, Razaban, Haul, dls",
-      "images": [
-        "img/acara-keagamaan-0-my3nvprk.jpg",
-        "img/acara-keagamaan-1-my3nvrng.jpg",
-        "img/acara-keagamaan-2-my3nvtpf.jpg",
-        "img/acara-keagamaan-3-my3nvvav.jpg"
-      ],
-      "image": "img/acara-keagamaan-0-my3nvprk.jpg",
-      "badge": "Umum",
-      "variants": [
-        {
-          "size": "Opsional",
-          "price": 550000
-        }
-      ],
-      "stock": true,
-      "ver": "c449f20"
-    },
-    {
-      "id": "doksi-ustadz-kyai",
-      "name": "Doksi Ustadz & Kyai",
-      "category": "Dokumentasi Khusus",
-      "origin": "Opsional",
-      "flower": "team",
-      "desc": "Dokumentasi khusus, Moment Pribadi, Asistent",
-      "images": [
-        "img/doksi-ustadz-kyai-0-my3nvwzt.jpg",
-        "img/doksi-ustadz-kyai-1-my3nvyev.jpg",
-        "img/doksi-ustadz-kyai-2-my3nvzo8.jpg",
-        "img/doksi-ustadz-kyai-3-my3nw18o.jpg",
-        "img/doksi-ustadz-kyai-4-my3nw2jw.jpg",
-        "img/doksi-ustadz-kyai-5-my3nw468.jpg"
-      ],
-      "image": "img/doksi-ustadz-kyai-0-my3nvwzt.jpg",
-      "badge": "Umum",
-      "variants": [
-        {
-          "size": "Opsional",
-          "price": 500000
-        }
-      ],
-      "stock": true,
-      "ver": "230af89"
+      "ver": "0446ac1"
     },
     {
       "id": "wedding-jh",
-      "name": "Wedding Jh",
+      "name": "Wedding Jahe",
       "category": "Wedding Jahe",
       "origin": "Opsional",
       "flower": "team",
@@ -387,8 +387,8 @@
           "price": 50000
         }
       ],
-      "stock": true,
-      "ver": "3c5dfb5"
+      "stock": false,
+      "ver": "20dac34"
     }
   ],
   "admin": {
