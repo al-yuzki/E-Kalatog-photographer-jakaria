@@ -1,5 +1,5 @@
 {
-  "rev": 1798244110607,
+  "rev": 1798286233265,
   "store": {
     "name": "Gog Potret & maut's potret29",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
@@ -30,7 +30,7 @@
     "ongkir": [],
     "voucher": [],
     "terisi": [],
-    "apiJadwal": "",
+    "apiJadwal": "https://script.google.com/macros/s/AKfycbxxH0GYVjpb6QtJk63dV8lJe2NGbftCLoBcqGhadnPuUyEjLZvW2E0KQqac01l7Y6Mo9w/exec",
     "bayar": [
       {
         "nama": "Transfer Bank",
@@ -64,7 +64,7 @@
         "img/wed-1-my3ntjlr.jpg",
         "img/wed-2-my3ntkze.jpg"
       ],
-      "ver": "2ffb55c"
+      "ver": "8cebf77"
     },
     {
       "id": "pre",
@@ -90,7 +90,7 @@
         "img/pre-4-my3ntuqt.jpg",
         "img/pre-5-my3ntwcs.jpg"
       ],
-      "ver": "ebed94f"
+      "ver": "64ccf3d"
     },
     {
       "id": "lamaran",
@@ -112,7 +112,7 @@
         "img/lamaran-0-my3ntxnt.jpg",
         "img/lamaran-1-my3ntz6s.jpg"
       ],
-      "ver": "3a81517"
+      "ver": "8ef5e62"
     },
     {
       "id": "ultah",
@@ -136,7 +136,7 @@
         "img/ultah-2-my3nu3ua.jpg",
         "img/ultah-3-my3nu5g2.jpg"
       ],
-      "ver": "7551b61"
+      "ver": "9775632"
     },
     {
       "id": "futsal",
@@ -162,7 +162,7 @@
         "img/futsal-4-my3nudbp.jpg",
         "img/futsal-5-my3nueol.jpg"
       ],
-      "ver": "47132e9"
+      "ver": "5bfacae"
     },
     {
       "id": "hunting",
@@ -185,7 +185,7 @@
         "img/hunting-1-my3nuhg2.jpg",
         "img/hunting-2-my3nuj73.jpg"
       ],
-      "ver": "fc53bba"
+      "ver": "576c751"
     },
     {
       "id": "khitanan-walimatul-hamil",
@@ -206,7 +206,7 @@
         }
       ],
       "stock": true,
-      "ver": "dba75a0"
+      "ver": "0446ac1"
     },
     {
       "id": "wedding-akad",
@@ -228,7 +228,7 @@
         }
       ],
       "stock": true,
-      "ver": "8617763"
+      "ver": "5a4eb5b"
     },
     {
       "id": "hunting-shoot",
@@ -254,7 +254,7 @@
         }
       ],
       "stock": true,
-      "ver": "cafc876"
+      "ver": "66ec8d5"
     },
     {
       "id": "acara-sekolahan",
@@ -277,7 +277,7 @@
         }
       ],
       "stock": true,
-      "ver": "99f1546"
+      "ver": "fcac2fd"
     },
     {
       "id": "random-acara",
@@ -303,7 +303,7 @@
         }
       ],
       "stock": true,
-      "ver": "fdd26d9"
+      "ver": "f256ecc"
     },
     {
       "id": "upacara-pelepasan",
@@ -329,7 +329,7 @@
         }
       ],
       "stock": true,
-      "ver": "2cc534a"
+      "ver": "e2f6d53"
     },
     {
       "id": "acara-keagamaan",
@@ -353,7 +353,7 @@
         }
       ],
       "stock": true,
-      "ver": "5991262"
+      "ver": "c449f20"
     },
     {
       "id": "doksi-ustadz-kyai",
@@ -379,7 +379,7 @@
         }
       ],
       "stock": true,
-      "ver": "8653268"
+      "ver": "230af89"
     }
   ],
   "admin": {
