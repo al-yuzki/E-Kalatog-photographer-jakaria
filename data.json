@@ -1,5 +1,5 @@
 {
-  "rev": 1798306712333,
+  "rev": 1798306985900,
   "store": {
     "name": "[Nama Usaha] Photography",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
@@ -34,12 +34,8 @@
     "bayar": [
       {
         "nama": "Transfer Bank",
-        "info": "BCA-12345678",
-        "pemilik": "jaka"
-      },
-      {
-        "nama": "E-Wallet / QRIS",
-        "info": ""
+        "info": "BRI-123456789",
+        "pemilik": "Jakaria"
       },
       {
         "nama": "Tunai",
