@@ -8,12 +8,8 @@
 <meta name="description" content="Katalog paket jasa fotografi. Pesan mudah via WhatsApp.">
 <!--og-start-->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Gog Potret &amp; maut&#39;s potret29 — Katalog Jasa Foto">
-<meta property="og:description" content="Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.">
-<meta property="og:url" content="https://al-yuzki.github.io/E-Kalatog-photographer-jakaria/">
-<meta property="og:image" content="https://al-yuzki.github.io/E-Kalatog-photographer-jakaria/img/cover-my3o3w3a.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/logo-my3o40o0.png">
+<meta property="og:title" content="Katalog Jasa Foto">
+<meta property="og:description" content="Pilih paket foto dan pesan lewat WhatsApp.">
 <!--og-end-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -233,6 +229,14 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
 #cartTop{cursor:pointer;font-family:inherit;white-space:nowrap}#cartTop.isi{background:var(--amber);border-color:var(--amber);color:#1a1200}
 @media(max-width:640px){.lbl{display:none}}
 .sum{display:grid;gap:4px}.sum div{display:flex;justify-content:space-between;gap:10px}
+.thumb img,.car>img,.gt img{object-fit:contain;background:#000}
+.car>img{cursor:zoom-in}
+.gt{width:104px;height:104px}.gt img{cursor:zoom-in}
+.thumb img{position:absolute;inset:0}.car>img{min-height:0;min-width:0}
+#toast{color:#111!important}
+#zoom{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.95);display:flex;align-items:center;justify-content:center;padding:56px 12px 12px}
+#zoom img{max-width:100%;max-height:100%;object-fit:contain}
+#zoom button{position:absolute;top:10px;right:10px;width:44px;height:44px;border:1px solid #555;border-radius:50%;background:#000;color:#fff;font-size:1.2rem;cursor:pointer}
 </style>
 </head>
 <body>
@@ -296,6 +300,8 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
   <button class="btn sec" id="aOut">Keluar</button>
   <span class="pill" id="state">Tersinkron</span>
 </div>
+
+<div id="zoom" role="dialog" aria-label="Pratinjau foto" hidden><button type="button" aria-label="Tutup pratinjau">✕</button><img alt="Pratinjau foto"></div>
 
 <!-- Detail produk -->
 <div class="mbg" id="mDetail" hidden>
@@ -371,7 +377,7 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
         <div class="gal" id="eGal"></div>
         <input type="file" id="eFile" accept="image/*" multiple hidden>
         <button type="button" class="btn sec sm" id="eFileBtn">+ Tambah foto</button>
-        <span class="hint">Foto dikecilkan otomatis.</span>
+        <span class="hint">Foto dikecilkan otomatis dan tidak dipotong. Ketuk foto untuk pratinjau.</span>
       </div>
       <label>Nama paket *<input id="eName" placeholder="Wedding"></label>
       <div class="two">
@@ -874,6 +880,13 @@ $("#grid").addEventListener("click",e=>{
   if(e.target.closest(".thumb,h3"))openDetail(p.id);
 });
 
+document.addEventListener("click",e=>{
+  const img=e.target.closest("#dCar img, #eGal img");
+  if(img){$("#zoom img").src=img.src;$("#zoom").hidden=false;return;}
+  if(e.target.closest("#zoom"))$("#zoom").hidden=true;
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#zoom").hidden){$("#zoom").hidden=true;e.stopImmediatePropagation();}},true);
+
 /* ================= PASSWORD ================= */
 const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");
 const unhex=h=>new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));
@@ -1144,8 +1157,7 @@ const DATA_FILE="data.json";
 const OG_A='<!--og'+'-start-->', OG_B='<!--og'+'-end-->';
 const absUrl=(base,path)=>/^https?:/.test(path)?path:base+path.replace(/^\//,"");
 function ogBlock(base,items,st){
-  const first=items.map(p=>imgsOf(p)[0]).find(usable);
-  const img=usable(st.cover)?st.cover:first;
+  const img=usable(st.cover)?st.cover:"";
   return [
     '<meta property="og:type" content="website">',
     `<meta property="og:title" content="${esc(store.name+" — Katalog Jasa Foto")}">`,
@@ -1161,9 +1173,9 @@ function replaceOg(html,block){
   if(a<0||b<a)return html;
   return html.slice(0,a+OG_A.length)+"\n"+block+"\n"+html.slice(b);
 }
-function pageHtml(p,base){
+function pageHtml(p,base,cover){
   const url=base+"p/"+p.id+".html", dest=base+"#"+p.id;
-  const first=imgsOf(p)[0], img=usable(first)?absUrl(base,first):"";
+  const img=usable(cover)?absUrl(base,cover):"";
   const title=p.name+" — "+store.name;
   const desc=("Mulai "+rupiah(minPrice(p))+" · "+[p.origin,p.desc].filter(Boolean).join(" · ")).slice(0,200);
   return `<!DOCTYPE html>
@@ -1249,7 +1261,7 @@ $("#pubBtn").addEventListener("click",async()=>{
 
     const pages={};
     if(cfg.base){
-      for(const p of items){const html=pageHtml(p,cfg.base);pages["p/"+p.id+".html"]=html;p.ver=(await gitSha(html)).slice(0,7);}
+      for(const p of items){const html=pageHtml(p,cfg.base,st.cover);pages["p/"+p.id+".html"]=html;p.ver=(await gitSha(html)).slice(0,7);}
     }else items.forEach(p=>{delete p.ver;});
 
     pst("Menyimpan data katalog…");
