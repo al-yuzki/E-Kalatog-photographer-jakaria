@@ -1,5 +1,5 @@
 {
-  "rev": 1798286233265,
+  "rev": 1798290983902,
   "store": {
     "name": "Gog Potret & maut's potret29",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
@@ -211,7 +211,7 @@
     {
       "id": "wedding-akad",
       "name": "Wedding/Akad",
-      "category": "Wdding/Akad",
+      "category": "Weding/Akad",
       "origin": "Opsional",
       "flower": "team",
       "desc": "Moment, Family, Semi, Friendly",
@@ -380,6 +380,29 @@
       ],
       "stock": true,
       "ver": "230af89"
+    },
+    {
+      "id": "wedding-jh",
+      "name": "Wedding Jh",
+      "category": "Wedding Jahe",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "menghangatkan badan, mencegah masuk angin, hangat di tenggorokan dan nyaman di lambung",
+      "images": [
+        "img/wedding-jh-0-my4g0kjf.jpg",
+        "img/wedding-jh-1-my4g0n3z.jpg",
+        "img/wedding-jh-2-my4g0p80.jpg"
+      ],
+      "image": "img/wedding-jh-0-my4g0kjf.jpg",
+      "badge": "Termurah",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 50000
+        }
+      ],
+      "stock": true,
+      "ver": "3c5dfb5"
     }
   ],
   "admin": {
