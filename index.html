@@ -8,10 +8,8 @@
 <meta name="description" content="Katalog paket jasa fotografi. Pesan mudah via WhatsApp.">
 <!--og-start-->
 <meta property="og:type" content="website">
-<meta property="og:title" content="[Nama Usaha] Photography — Katalog Jasa Foto">
-<meta property="og:description" content="Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.">
-<meta property="og:url" content="https://al-yuzki.github.io/E-Kalatog-photographer-jakaria/">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Katalog Jasa Foto">
+<meta property="og:description" content="Pilih paket foto dan pesan lewat WhatsApp.">
 <!--og-end-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -239,6 +237,8 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
 #zoom{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.95);display:flex;align-items:center;justify-content:center;padding:56px 12px 12px}
 #zoom img{max-width:100%;max-height:100%;object-fit:contain}
 #zoom button{position:absolute;top:10px;right:10px;width:44px;height:44px;border:1px solid #555;border-radius:50%;background:#000;color:#fff;font-size:1.2rem;cursor:pointer}
+#payInfo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;font-size:16px;overflow-wrap:anywhere}
+#copyRek{margin-left:auto;border:1px solid var(--amber);border-radius:8px;background:none;color:var(--amber);cursor:pointer;font:inherit;font-size:.8rem;min-height:36px;padding:6px 14px}
 </style>
 </head>
 <body>
@@ -336,7 +336,7 @@ details ol{padding-left:20px;margin-top:6px;display:grid;gap:4px}
       <label id="vWrap">Kode diskon<input type="text" id="fVoucher" autocapitalize="characters" autocomplete="off"></label>
       <p class="hint" id="vMsg"></p>
       <label id="payWrap">Metode pembayaran *<select id="fPay"></select></label>
-      <p class="hint" id="payInfo"></p>
+      <div id="payInfo" hidden><span id="payText"></span><button type="button" id="copyRek">Salin No.Rekening</button></div>
       <div class="sum" id="oSum"></div>
       <div class="total"><span>Perkiraan total</span><strong id="oTotal">Rp0</strong></div>
       <p class="hint" id="oNote"></p>
@@ -723,7 +723,23 @@ function cekTanggal(){
   $("#dateMsg").textContent=penuh?PESAN_TERISI:""; $("#dateMsg").hidden=!penuh;
   return !penuh;
 }
-function payInfo(){const b=site.bayar.filter(x=>x.nama)[$("#fPay").value===""?-1:+$("#fPay").value];$("#payInfo").textContent=b&&b.info?b.info:"";}
+let noRek="";
+function payInfo(){
+  const b=site.bayar.filter(x=>x.nama)[$("#fPay").value===""?-1:+$("#fPay").value];
+  const info=b?String(b.info||"").trim():"", pemilik=b?String(b.pemilik||"").trim():"", bank=b?String(b.bank||"").trim():"";
+  noRek=/^[\d\s.\-]+$/.test(info)?info.replace(/\D/g,""):(info.match(/\d{5,}/)||[""])[0];
+  $("#payInfo").hidden=!(bank||info||pemilik);
+  $("#payText").textContent=bank||info||pemilik?[bank||b.nama,info,pemilik].filter(Boolean).join("-"):"";
+  $("#copyRek").hidden=!noRek;
+}
+async function salin(t){
+  try{await navigator.clipboard.writeText(t);return true;}catch(e){}
+  const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";
+  $("#mOrder").appendChild(a);a.select();
+  let ok=false;try{ok=document.execCommand("copy");}catch(e){}
+  a.remove();return ok;
+}
+$("#copyRek").addEventListener("click",async()=>{toast(await salin(noRek)?"Nomor rekening disalin":"Gagal menyalin. Nomor: "+noRek);});
 function drawSum(sub){
   const h=hitung(sub);
   $("#oSum").innerHTML=`<div><span>Subtotal</span><span>${rupiah(sub)}</span></div>`+
@@ -1077,7 +1093,7 @@ function listEditor(host,arr,fields,blank,onChange){
   arr.forEach((it,i)=>{
     const row=document.createElement("div");row.className="lrow";
     fields.forEach(f=>{
-      const inp=document.createElement("input");if(f.type)inp.type=f.type;inp.placeholder=f.ph||"";inp.value=f.k?it[f.k]:it;
+      const inp=document.createElement("input");if(f.type)inp.type=f.type;inp.placeholder=f.ph||"";inp.value=f.k?(it[f.k]||""):it;
       if(f.cls)inp.className=f.cls;
       inp.addEventListener("input",()=>{if(f.k)it[f.k]=inp.value;else arr[i]=inp.value;onChange();});
       row.appendChild(inp);
@@ -1113,7 +1129,7 @@ function fillBayar(){
   const ch=()=>persist(true);
   listEditor($("#bShip"),site.ongkir,[{k:"wilayah",ph:"Area"},{k:"biaya",ph:"Biaya, mis. 15000"}],()=>({wilayah:"",biaya:""}),ch);
   listEditor($("#bVoucher"),site.voucher,[{k:"kode",ph:"Kode"},{k:"potongan",ph:"10% atau 15000"},{k:"min",ph:"Min. belanja"}],()=>({kode:"",potongan:"",min:""}),ch);
-  listEditor($("#bPay"),site.bayar,[{k:"nama",ph:"Nama metode"},{k:"info",ph:"No. rekening / keterangan"}],()=>({nama:"",info:""}),ch);
+  listEditor($("#bPay"),site.bayar,[{k:"nama",ph:"Nama metode"},{k:"bank",ph:"Nama bank"},{k:"info",ph:"No. rekening"},{k:"pemilik",ph:"Nama penerima"}],()=>({nama:"",bank:"",info:"",pemilik:""}),ch);
 }
 $("#jApi").addEventListener("input",()=>{site.apiJadwal=$("#jApi").value.trim();persist(true);});
 $("#aJadwal").addEventListener("click",()=>{$("#jApi").value=site.apiJadwal;site.terisi.sort();listEditor($("#jList"),site.terisi,[{k:null,type:"date"}],"",()=>persist(true));showM("mJadwal");});
