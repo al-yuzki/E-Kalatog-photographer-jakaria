@@ -1,16 +1,16 @@
 {
-  "rev": 1798081281811,
+  "rev": 1798243786328,
   "store": {
-    "name": "JackMaut Photography",
+    "name": "Gog Potret & maut's potret29",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
     "whatsapp": "6285775517756",
-    "instagram": "Jackmaut",
-    "email": "jackmaut",
-    "address": "Kabupaten Tangerang, Tigaraksa."
+    "instagram": "Maut's29 @Teamburi_Official",
+    "email": "",
+    "address": "Jln.Raya Tmn Adiyasa kp.gardu No.26 Rt.003/006 Ds.Cileles Kec.Tigaraksa Kab.Tangerang Prov.Banten Kode Pos 15730."
   },
   "site": {
-    "eyebrow": "Selamat Datang",
-    "title": "Jasa Foto\nuntuk setiap momen",
+    "eyebrow": "Jasa Foto Freelance",
+    "title": "Gog Potret",
     "cta": "Lihat Paket",
     "steps": [
       "Pilih paket",
@@ -25,143 +25,361 @@
       "Jadwal dipastikan setelah dikonfirmasi lewat WhatsApp.",
       "Siapkan tanggal, jam mulai, dan lokasi acara."
     ],
-    "cover": "",
-    "logo": "",
+    "cover": "img/cover-my3nw5lt.jpg",
+    "logo": "img/logo-my3nw7as.png",
     "ongkir": [],
     "voucher": [],
     "terisi": [],
-    "apiJadwal": "https://script.google.com/macros/s/AKfycbxxH0GYVjpb6QtJk63dV8lJe2NGbftCLoBcqGhadnPuUyEjLZvW2E0KQqac01l7Y6Mo9w/exec",
+    "apiJadwal": "",
     "bayar": [
       {
         "nama": "Transfer Bank",
-        "info": ""
-      },
-      {
-        "nama": "E-Wallet / QRIS",
-        "info": ""
+        "info": "BRI-053601028097501"
       },
       {
         "nama": "Tunai",
-        "info": ""
+        "info": "DANA-085775517756"
       }
     ]
   },
   "products": [
     {
       "id": "wed",
-      "name": "Wedding",
-      "category": "Pernikahan",
-      "origin": "07.00 - 21.00",
-      "flower": "",
-      "desc": "Akad + resepsi, full day",
-      "image": "img/wed-0-my0yndfm.jpg",
-      "badge": "",
+      "name": "profil",
+      "category": "menu utama",
+      "origin": "custom",
+      "flower": "team",
+      "desc": "konsultasi vendor acara\n\n\n\n\n\nFotografer yang fokus menangkap cerita lewat cahaya, komposisi, dan momen jujur. Berpengalaman di sesi portrait, event, dan komersial dengan alur kerja rapi dari pemotretan sampai color grading.",
+      "image": "img/wed-0-my3nti3e.jpg",
+      "badge": "terutama",
       "variants": [
         {
-          "size": "8 - 12 jam",
-          "price": 3500000
+          "size": "Opsional",
+          "price": 50000
+        }
+      ],
+      "stock": false,
+      "images": [
+        "img/wed-0-my3nti3e.jpg",
+        "img/wed-1-my3ntjlr.jpg",
+        "img/wed-2-my3ntkze.jpg"
+      ],
+      "ver": "2ffb55c"
+    },
+    {
+      "id": "pre",
+      "name": "Wedding",
+      "category": "Pernikahan",
+      "origin": "07:15-17:15",
+      "flower": "team",
+      "desc": "Wedding Indoor & Outdoor semi, family, friendly",
+      "image": "img/pre-0-my3ntmnt.jpg",
+      "badge": "Terbanyak",
+      "variants": [
+        {
+          "size": "menyesuaikan",
+          "price": 800000
         }
       ],
       "stock": true,
       "images": [
-        "img/wed-0-my0yndfm.jpg"
+        "img/pre-0-my3ntmnt.jpg",
+        "img/pre-1-my3ntofs.jpg",
+        "img/pre-2-my3ntqcl.jpg",
+        "img/pre-3-my3ntrzy.jpg",
+        "img/pre-4-my3ntuqt.jpg",
+        "img/pre-5-my3ntwcs.jpg"
       ],
-      "ver": "789db4b"
-    },
-    {
-      "id": "pre",
-      "name": "Prewedding",
-      "category": "Pernikahan",
-      "origin": "06.00 - 18.00",
-      "flower": "",
-      "desc": "Sesi foto outdoor / studio",
-      "image": "",
-      "badge": "",
-      "variants": [
-        {
-          "size": "4 - 8 jam",
-          "price": 1500000
-        }
-      ],
-      "stock": true,
-      "images": [],
-      "ver": "8567e88"
+      "ver": "ebed94f"
     },
     {
       "id": "lamaran",
-      "name": "Engagement / Lamaran",
-      "category": "Pernikahan",
-      "origin": "08.00 - 17.00",
-      "flower": "",
-      "desc": "Acara keluarga, semi formal",
-      "image": "",
-      "badge": "",
+      "name": "Engagement & Marriage proposal",
+      "category": "Lamaran & Tunangan",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Family, Formal, Semi, Friendly",
+      "image": "img/lamaran-0-my3ntxnt.jpg",
+      "badge": "Terlaris",
       "variants": [
         {
-          "size": "3 - 6 jam",
-          "price": 1000000
+          "size": "Opsional",
+          "price": 250000
         }
       ],
       "stock": true,
-      "images": [],
-      "ver": "d0f739e"
+      "images": [
+        "img/lamaran-0-my3ntxnt.jpg",
+        "img/lamaran-1-my3ntz6s.jpg"
+      ],
+      "ver": "3a81517"
     },
     {
       "id": "ultah",
       "name": "Ulang Tahun",
-      "category": "Acara",
-      "origin": "13.00 - 21.00",
-      "flower": "",
+      "category": "Perayaan",
+      "origin": "Opsional",
+      "flower": "team",
       "desc": "Anak / dewasa, indoor & outdoor",
-      "image": "",
-      "badge": "",
+      "image": "img/ultah-0-my3nu0jj.jpg",
+      "badge": "Terlaris",
       "variants": [
         {
-          "size": "2 - 4 jam",
-          "price": 600000
+          "size": "Opsional",
+          "price": 550000
         }
       ],
       "stock": true,
-      "images": [],
-      "ver": "6ff8f3f"
+      "images": [
+        "img/ultah-0-my3nu0jj.jpg",
+        "img/ultah-1-my3nu21z.jpg",
+        "img/ultah-2-my3nu3ua.jpg",
+        "img/ultah-3-my3nu5g2.jpg"
+      ],
+      "ver": "7551b61"
     },
     {
       "id": "futsal",
-      "name": "Futsal / Olahraga",
-      "category": "Olahraga & Hobi",
-      "origin": "15.00 - 23.00",
-      "flower": "",
-      "desc": "Per match / per turnamen",
-      "image": "",
-      "badge": "",
+      "name": "Spesial Beauty",
+      "category": "Beauty",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Moment, sesi, semi, formal",
+      "image": "img/futsal-0-my3nu705.jpg",
+      "badge": "Baru",
       "variants": [
         {
-          "size": "2 - 3 jam",
-          "price": 400000
+          "size": "Opsional",
+          "price": 150000
         }
       ],
       "stock": true,
-      "images": [],
-      "ver": "2450b2a"
+      "images": [
+        "img/futsal-0-my3nu705.jpg",
+        "img/futsal-1-my3nu8i6.jpg",
+        "img/futsal-2-my3nu9xn.jpg",
+        "img/futsal-3-my3nubgk.jpg",
+        "img/futsal-4-my3nudbp.jpg",
+        "img/futsal-5-my3nueol.jpg"
+      ],
+      "ver": "47132e9"
     },
     {
       "id": "hunting",
-      "name": "Hunting / Street Hunting",
-      "category": "Olahraga & Hobi",
-      "origin": "05.30 - 09.00 / 15.30 - 18.30",
-      "flower": "",
-      "desc": "Golden hour, hunting bareng model",
-      "image": "",
-      "badge": "",
+      "name": "Freewed/Freweeding",
+      "category": "Abadikan Moment",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Semi, Outdoor, Indoor, Family.",
+      "image": "img/hunting-0-my3nug7o.jpg",
+      "badge": "Umum",
       "variants": [
         {
-          "size": "2 - 3 jam",
-          "price": 300000
+          "size": "Opsional",
+          "price": 350000
         }
       ],
       "stock": true,
-      "images": [],
-      "ver": "b69aadf"
+      "images": [
+        "img/hunting-0-my3nug7o.jpg",
+        "img/hunting-1-my3nuhg2.jpg",
+        "img/hunting-2-my3nuj73.jpg"
+      ],
+      "ver": "fc53bba"
+    },
+    {
+      "id": "khitanan-walimatul-hamil",
+      "name": "Khitanan & Walimatul Hamil",
+      "category": "KHitan & W.H",
+      "origin": "Opsional",
+      "flower": "Team",
+      "desc": "Moment, Family, Friendly",
+      "images": [
+        "img/khitanan-walimatul-hamil-0-my3nukhk.jpg"
+      ],
+      "image": "img/khitanan-walimatul-hamil-0-my3nukhk.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 450000
+        }
+      ],
+      "stock": true,
+      "ver": "dba75a0"
+    },
+    {
+      "id": "wedding-akad",
+      "name": "Wedding/Akad",
+      "category": "Wdding/Akad",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Moment, Family, Semi, Friendly",
+      "images": [
+        "img/wedding-akad-0-my3numac.jpg",
+        "img/wedding-akad-1-my3nuplr.jpg"
+      ],
+      "image": "img/wedding-akad-0-my3numac.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 350000
+        }
+      ],
+      "stock": true,
+      "ver": "8617763"
+    },
+    {
+      "id": "hunting-shoot",
+      "name": "Hunting Shoot",
+      "category": "Hunting/Shoot Photos",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Moment, Solo, Group, Outdoor, Semi, Model",
+      "images": [
+        "img/hunting-shoot-0-my3nur9f.jpg",
+        "img/hunting-shoot-1-my3nusu7.jpg",
+        "img/hunting-shoot-2-my3nuubv.jpg",
+        "img/hunting-shoot-3-my3nuvj2.jpg",
+        "img/hunting-shoot-4-my3nuwyr.jpg",
+        "img/hunting-shoot-5-my3nuyc1.jpg"
+      ],
+      "image": "img/hunting-shoot-0-my3nur9f.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 250000
+        }
+      ],
+      "stock": true,
+      "ver": "cafc876"
+    },
+    {
+      "id": "acara-sekolahan",
+      "name": "Acara Sekolahan",
+      "category": "Moment",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Lomba, Kartini, Dll",
+      "images": [
+        "img/acara-sekolahan-0-my3nuztg.jpg",
+        "img/acara-sekolahan-1-my3nv1c5.jpg",
+        "img/acara-sekolahan-2-my3nv2q3.jpg"
+      ],
+      "image": "img/acara-sekolahan-0-my3nuztg.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 200000
+        }
+      ],
+      "stock": true,
+      "ver": "99f1546"
+    },
+    {
+      "id": "random-acara",
+      "name": "Random Acara",
+      "category": "Abadikan Moment",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Santunan, Takbiran, Sahur, Tour, Iklan, Komunitas, Group, Paguyuban",
+      "images": [
+        "img/random-acara-0-my3nv4b0.jpg",
+        "img/random-acara-1-my3nv5v2.jpg",
+        "img/random-acara-2-my3nv7dn.jpg",
+        "img/random-acara-3-my3nv9en.jpg",
+        "img/random-acara-4-my3nvauw.jpg",
+        "img/random-acara-5-my3nvcck.jpg"
+      ],
+      "image": "img/random-acara-0-my3nv4b0.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 250000
+        }
+      ],
+      "stock": true,
+      "ver": "fdd26d9"
+    },
+    {
+      "id": "upacara-pelepasan",
+      "name": "Upacara & Pelepasan",
+      "category": "Sekolah",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Upacara, Pelepasan, Pentas, Pashion show, Dls",
+      "images": [
+        "img/upacara-pelepasan-0-my3nvdxe.jpg",
+        "img/upacara-pelepasan-1-my3nvhea.jpg",
+        "img/upacara-pelepasan-2-my3nvjap.jpg",
+        "img/upacara-pelepasan-3-my3nvkz9.jpg",
+        "img/upacara-pelepasan-4-my3nvmlj.jpg",
+        "img/upacara-pelepasan-5-my3nvo44.jpg"
+      ],
+      "image": "img/upacara-pelepasan-0-my3nvdxe.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 200000
+        }
+      ],
+      "stock": true,
+      "ver": "2cc534a"
+    },
+    {
+      "id": "acara-keagamaan",
+      "name": "Acara Keagamaan",
+      "category": "Moment & dokumentasi",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Acara, Maulid, Isra mira'z, Razaban, Haul, dls",
+      "images": [
+        "img/acara-keagamaan-0-my3nvprk.jpg",
+        "img/acara-keagamaan-1-my3nvrng.jpg",
+        "img/acara-keagamaan-2-my3nvtpf.jpg",
+        "img/acara-keagamaan-3-my3nvvav.jpg"
+      ],
+      "image": "img/acara-keagamaan-0-my3nvprk.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 550000
+        }
+      ],
+      "stock": true,
+      "ver": "5991262"
+    },
+    {
+      "id": "doksi-ustadz-kyai",
+      "name": "Doksi Ustadz & Kyai",
+      "category": "Dokumentasi Khusus",
+      "origin": "Opsional",
+      "flower": "team",
+      "desc": "Dokumentasi khusus, Moment Pribadi, Asistent",
+      "images": [
+        "img/doksi-ustadz-kyai-0-my3nvwzt.jpg",
+        "img/doksi-ustadz-kyai-1-my3nvyev.jpg",
+        "img/doksi-ustadz-kyai-2-my3nvzo8.jpg",
+        "img/doksi-ustadz-kyai-3-my3nw18o.jpg",
+        "img/doksi-ustadz-kyai-4-my3nw2jw.jpg",
+        "img/doksi-ustadz-kyai-5-my3nw468.jpg"
+      ],
+      "image": "img/doksi-ustadz-kyai-0-my3nvwzt.jpg",
+      "badge": "Umum",
+      "variants": [
+        {
+          "size": "Opsional",
+          "price": 500000
+        }
+      ],
+      "stock": true,
+      "ver": "8653268"
     }
   ],
   "admin": {
