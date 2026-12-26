@@ -1,5 +1,5 @@
 {
-  "rev": 1798298054467,
+  "rev": 1798302235005,
   "store": {
     "name": "Gog Potret & maut's potret29",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
@@ -27,7 +27,12 @@
     ],
     "cover": "img/cover-my3o3w3a.jpg",
     "logo": "img/logo-my3o40o0.png",
-    "ongkir": [],
+    "ongkir": [
+      {
+        "wilayah": "Opsional",
+        "biaya": "Penyesuaian"
+      }
+    ],
     "voucher": [],
     "terisi": [],
     "apiJadwal": "https://script.google.com/macros/s/AKfycbz33e1Kxfinlnr4sq0xiw28O4t-Nfkddi5T_rC4Eq5JF89lET3gaXDgtLabUC-necBO/exec",
@@ -37,8 +42,12 @@
         "info": "BRI-053601028097501"
       },
       {
-        "nama": "Tunai",
+        "nama": "Transfer Dana",
         "info": "DANA-085775517756"
+      },
+      {
+        "nama": "Tunai",
+        "info": ""
       }
     ]
   },
