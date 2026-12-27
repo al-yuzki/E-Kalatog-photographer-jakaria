@@ -1,5 +1,5 @@
 {
-  "rev": 1798369586718,
+  "rev": 1798389167276,
   "store": {
     "name": "Gog Potret & maut's potret29",
     "tagline": "Abadikan momen Anda. Pilih paket, tentukan jadwal, pesan lewat WhatsApp.",
@@ -59,13 +59,25 @@
       "category": "Pernikahan",
       "origin": "07:15-17:15",
       "flower": "team",
-      "desc": "Wedding Indoor & Outdoor semi, family, friendly",
+      "desc": "Wedding Indoor & Outdoor, semi, family, friendly",
       "image": "img/pre-0-my3ntmnt.jpg",
       "badge": "Terbanyak",
       "variants": [
         {
-          "size": "menyesuaikan",
-          "price": 800000
+          "size": "dokumentasi",
+          "price": 750000
+        },
+        {
+          "size": "+ 1 Album",
+          "price": 1700000
+        },
+        {
+          "size": "+ 2 Bingkai",
+          "price": 1400000
+        },
+        {
+          "size": "+ 1 Bingkai",
+          "price": 1200000
         }
       ],
       "stock": true,
@@ -77,7 +89,7 @@
         "img/pre-4-my3ntuqt.jpg",
         "img/pre-5-my3ntwcs.jpg"
       ],
-      "ver": "64ccf3d"
+      "ver": "db14ebb"
     },
     {
       "id": "lamaran",
@@ -107,23 +119,23 @@
       "category": "Perayaan",
       "origin": "Opsional",
       "flower": "team",
-      "desc": "Anak / dewasa, indoor & outdoor",
-      "image": "img/ultah-0-my3nu0jj.jpg",
+      "desc": "Anak, remaja, dewasa, indoor & outdoor, semi, model",
+      "image": "img/ultah-0-my62gs2b.jpg",
       "badge": "Terlaris",
       "variants": [
         {
           "size": "Opsional",
-          "price": 550000
+          "price": 450000
         }
       ],
       "stock": true,
       "images": [
+        "img/ultah-0-my62gs2b.jpg",
         "img/ultah-0-my3nu0jj.jpg",
         "img/ultah-1-my3nu21z.jpg",
-        "img/ultah-2-my3nu3ua.jpg",
-        "img/ultah-3-my3nu5g2.jpg"
+        "img/ultah-2-my3nu3ua.jpg"
       ],
-      "ver": "9775632"
+      "ver": "75d0958"
     },
     {
       "id": "futsal",
@@ -179,12 +191,17 @@
       "name": "Khitanan & Walimatul Hamil",
       "category": "KHitan & W.H",
       "origin": "Opsional",
-      "flower": "Team",
+      "flower": "team",
       "desc": "Moment, Family, Friendly",
       "images": [
-        "img/khitanan-walimatul-hamil-0-my3nukhk.jpg"
+        "img/khitanan-walimatul-hamil-0-my62gu5y.jpg",
+        "img/khitanan-walimatul-hamil-1-my62gvp0.jpg",
+        "img/khitanan-walimatul-hamil-2-my62gxfz.jpg",
+        "img/khitanan-walimatul-hamil-3-my62gzbv.jpg",
+        "img/khitanan-walimatul-hamil-4-my62h0rl.jpg",
+        "img/khitanan-walimatul-hamil-5-my62h2re.jpg"
       ],
-      "image": "img/khitanan-walimatul-hamil-0-my3nukhk.jpg",
+      "image": "img/khitanan-walimatul-hamil-0-my62gu5y.jpg",
       "badge": "Umum",
       "variants": [
         {
@@ -311,7 +328,7 @@
       "badge": "Umum",
       "variants": [
         {
-          "size": "Opsional",
+          "size": "Opsional 3jam",
           "price": 200000
         }
       ],
@@ -370,7 +387,7 @@
     },
     {
       "id": "wedding-jh",
-      "name": "Wedding Jh",
+      "name": "Wedding Jahe",
       "category": "Wedding Jahe",
       "origin": "Opsional",
       "flower": "team",
@@ -378,6 +395,7 @@
       "images": [
         "img/wedding-jh-0-my4g0kjf.jpg",
         "img/wedding-jh-1-my4g0n3z.jpg",
+        "img/wedding-jh-2-my62h4ed.jpg",
         "img/wedding-jh-2-my4g0p80.jpg"
       ],
       "image": "img/wedding-jh-0-my4g0kjf.jpg",
@@ -388,8 +406,8 @@
           "price": 50000
         }
       ],
-      "stock": true,
-      "ver": "3c5dfb5"
+      "stock": false,
+      "ver": "20dac34"
     }
   ],
   "admin": {
